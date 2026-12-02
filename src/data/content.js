@@ -18,7 +18,7 @@ export const projects = [
     stars: 84,
     summary: 'An assistant for new deckbuilders of Magic: the Gathering EDH decks using the 8x8 deckbuilding formula.',
     description:
-      'MTG Deck Assistant is a full-stack web application that helps Magic: The Gathering players new to deckbuilding create Commander (EDH) decks. Users can search for cards via a Scryfall-powered lookup, get AI-generated card tags and thematic categorizations through Google Gemini, and receive machine-learning-driven card recommendations from the CardMystic API. The app aggregates data from multiple external sources: Scryfall, Gemini, CardMystic, and EDHREC, through a Node.js/Express backend presented through a React/TypeScript frontend with interactive deck-building screens.',
+      'MTG Deck Assistant is a full-stack web application that helps Magic: The Gathering players new to deckbuilding create Commander (EDH) decks. Users can search for cards via a Scryfall-powered lookup, get AI-generated card tags and thematic categorizations through Google Gemini, and receive machine-learning-driven card recommendations from the CardMystic API. The app aggregates data from multiple external sources: Scryfall, Gemini, CardMystic, and EDHREC, through a Node.js/Express backend presented through a React/TypeScript frontend with interactive deck-building screens. Currently, it is being hosted on a trial account, so it can timeout the first time you generate results. All consecutive searches should be quick and responsive.',
     tags: ['React + TS', 'Node + Express', 'AI'],
     role: 'Solo project',
     links: { repo: 'https://github.com/ethandenverking/MTG_Deck_Assistant', demo: 'https://edh-8x8-assistant.com/', image: '/8x8screenshot.png' },
